@@ -31,11 +31,20 @@ sw.Stop();
 Console.WriteLine($"The solutions for day three:\nPart 1: {part1}\nPart 2: {part2}");
 Console.WriteLine($"Time: {sw.ElapsedMilliseconds}");
 
-// Day 5
+// Day 4
 sw.Restart();
 Day4 day4 = new Day4();
 part1 = day4.PartOne();
 part2 = day4.PartTwo();
 sw.Stop();
 Console.WriteLine($"The solutions for day four:\nPart 1: {part1}\nPart 2: {part2}");
+Console.WriteLine($"Time: {sw.ElapsedMilliseconds}");
+
+// Day 5
+sw.Restart();
+Day5 day5 = new Day5();
+part1 = day5.PartOne();
+part2 = day5.PartTwo();
+sw.Stop();
+Console.WriteLine($"The solutions for day five:\nPart 1: {part1}\nPart 2: {part2}");
 Console.WriteLine($"Time: {sw.ElapsedMilliseconds}");
