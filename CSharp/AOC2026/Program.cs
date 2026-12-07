@@ -48,3 +48,12 @@ part2 = day5.PartTwo();
 sw.Stop();
 Console.WriteLine($"The solutions for day five:\nPart 1: {part1}\nPart 2: {part2}");
 Console.WriteLine($"Time: {sw.ElapsedMilliseconds}");
+
+// Day 6
+sw.Restart();
+Day6 day6 = new Day6();
+part1 = day6.PartOne();
+part2 = day6.PartTwo();
+sw.Stop();
+Console.WriteLine($"The solutions for day six:\nPart 1: {part1}\nPart 2: {part2}");
+Console.WriteLine($"Time: {sw.ElapsedMilliseconds}");
